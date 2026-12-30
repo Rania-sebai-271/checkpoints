@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderlust | Travel Agency</title>
+    <link rel="icon"href="https://img.magnific.com/premium-vector/travel-app-logo-icon-brand-identity-sign-symbol_880781-733.jpg?semt=ais_hybrid&w=740&q=80">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="Travel Agency.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home"><i class="wanderlast"></i>WANDERLUST</a>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#destinations">Destinations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tours">Tours</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section id="home" class="hero-section">
+        <div class="hero-overlay">
+            <div class="container text-center">
+                <p class="hero-small-title">YOUR JOURNEY STARTS HERE</p>
+                <h1>Discover Beyond Borders</h1>
+                <p class="hero-description">Explore beautiful destinations, discover new cultures, and create unforgettable memories with us.</p>
+                <a href="#destinations" class="btn btn-travel">Explore Destinations</a>
+            </div>
+        </div>
+    </section>
+    <section id="destinations" class="destinations-section">
+        <div class="container">
+            <div class="section-heading text-center">
+                <h2>Popular Destinations</h2>
+                <p> Find your next adventure and explore some of the world's most beautiful places.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card destination-card h-100">
+                        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800" class="card-img-top" alt="Bali Indonesia">
+                        <div class="card-body">
+                            <h6 class="destination-location"><i class="bi bi-geo-alt-fill"></i>Indonesia</h6>
+                            <h5 class="card-title">Bali</h5>
+                            <p class="card-text">Discover tropical beaches, peaceful temples, beautiful rice terraces, and breathtaking sunsets.</p>
+                            <a href="https://www.indonesia.travel/" target="_blank" class="btn btn-outline-travel">Learn More!</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card destination-card h-100">
+                        <img src="https://images.unsplash.com/photo-1613395877344-13d4a8e0d49e?w=800" class="card-img-top" alt="Santorini Greece">
+                        <div class="card-body">
+                            <h6 class="destination-location"><i class="bi bi-geo-alt-fill"></i>Greece</h6>
+                            <h5 class="card-title">Santorini</h5>
+                            <p class="card-text">Enjoy stunning white architecture, blue-domed churches, crystal-clear waters, and romantic sunsets.</p>
+                            <a href="https://www.visitgreece.gr/" target="_blank" class="btn btn-outline-travel">Learn More!</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card destination-card h-100">
+                        <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=800" class="card-img-top" alt="Swiss Alps">
+                        <div class="card-body">
+                            <h6 class="destination-location"><i class="bi bi-geo-alt-fill"></i>Switzerland</h6>
+                            <h5 class="card-title">Swiss Alps</h5>
+                            <p class="card-text"> Experience magnificent mountains, charming villages, peaceful lakes, and unforgettable adventures.</p>
+                            <a href="https://www.myswitzerland.com/" target="_blank" class="btn btn-outline-travel">Learn More!</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="tours" class="tours-section">
+        <div class="container">
+            <div class="section-heading text-center">
+                <h2>Explore Our Tour Packages</h2>
+                <p>Choose the perfect experience for your next journey.</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-12 col-lg-9">
+                    <div class="accordion" id="tourAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#tourOne" aria-expanded="true" aria-controls="tourOne"><i class="bi bi-compass me-2"></i>Adventure Escape</button>
+                            </h2>
+                            <div id="tourOne" class="accordion-collapse collapse show" data-bs-parent="#tourAccordion">
+                                <div class="accordion-body">
+                                    <p>Discover exciting outdoor activities, mountain adventures, hiking trails, and breathtaking natural landscapes.</p>
+                                    <p><strong>Duration:</strong> 7 Days</p>
+                                    <p><strong>Destination:</strong>Swiss Alps</p>
+                                    <a href="#contact" class="tour-link"> View Details<i class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#tourTwo" aria-expanded="false" aria-controls="tourTwo"><i class="bi bi-heart me-2"></i>Romantic Getaway</button>
+                            </h2>
+                            <div id="tourTwo" class="accordion-collapse collapse" data-bs-parent="#tourAccordion">
+                                <div class="accordion-body">
+                                    <p>Enjoy peaceful beaches, romantic dinners, beautiful sunsets, and unforgettable moments with your loved one.</p>
+                                    <p><strong>Duration:</strong> 5 Days</p>
+                                    <p><strong>Destination:</strong> Santorini, Greece</p>
+                                    <a href="#contact" class="tour-link"> View Details <i class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#tourThree" aria-expanded="false" aria-controls="tourThree"><i class="bi bi-globe me-2"></i>Cultural Discovery</button>
+                            </h2>
+                            <div id="tourThree" class="accordion-collapse collapse" data-bs-parent="#tourAccordion">
+                                <div class="accordion-body">
+                                    <p>Immerse yourself in local traditions, explore ancient temples, discover unique architecture, and experience authentic local culture.</p>
+                                    <p><strong>Duration:</strong> 6 Days</p>
+                                    <p><strong>Destination:</strong>Bali, Indonesia</p>
+                                    <a href="#contact" class="tour-link"> View Details<i class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-heading text-center">
+                <h2>Plan Your Next Adventure</h2>
+                <p>Tell us where you want to go. We will help you make your dream trip a reality!</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-12 col-md-8 col-lg-7">
+                    <div class="contact-box">
+                        <form action="#" method="post">
+                            <div class="mb-3">
+                                <label for="name" class="form-label"> Full Name </label>
+                                <input type="text" class="form-control" id="name" name="name" placeholder="Enter your name" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label"> Email Address </label>
+                                <input type="email" class="form-control" id="email" name="email" placeholder="Enter your email" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="destination" class="form-label"> Destination of Interest </label>
+                                <select class="form-select" id="destination" name="destination" required>
+                                    <option value="" selected disabled> Choose a destination </option>
+                                    <option value="Bali"> Bali, Indonesia </option>
+                                    <option value="Santorini"> Santorini, Greece</option>
+                                    <option value="Swiss Alps"> Swiss Alps, Switzerland </option>
+                                    <option value="Other"> Other Destination </option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label"> Your Message </label>
+                                <textarea class="form-control" id="message" name="message" rows="5" placeholder="Tell us about your dream trip..." required></textarea>
+                            </div>
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-travel"> Send Message </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container text-center">
+            <h3>WANDERLUST</h3>
+            <p> Discover Beyond Borders.</p>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                <a href="https://www.instagram.com/" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                <a href="https://www.tiktok.com/" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+            </div>
+            <hr>
+            <p class="copyright"> Copy rights; 2026 Wanderlust Travel Agency.All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
