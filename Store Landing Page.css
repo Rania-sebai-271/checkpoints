@@ -1,0 +1,469 @@
+/* Genaral settings: */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #fffaf4;
+    color: #3d3531;
+    margin: 0;
+}
+
+/* Prevent the sticky navbar from covering section titles */
+section, footer {
+    scroll-margin-top: 75px;
+}
+
+/* Header: */
+
+.my-navbar {
+    background-color: #ffffff;
+    padding: 15px 0;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+/* Store logo: */
+.logo {
+    color: #a9573c;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: #d99b69;
+}
+
+/* Navigation links: */
+.my-navbar .nav-link {
+    color: #51453f;
+    font-size: 15px;
+    font-weight: 500;
+    margin-left: 18px;
+    transition: 0.3s;
+}
+
+.my-navbar .nav-link:hover {
+    color: #b66a4d;
+}
+
+/* Navigation shopping button: */
+.nav-btn {
+    background-color: #a9573c;
+    color: white;
+    border-radius: 25px;
+    padding: 9px 22px;
+    font-size: 14px;
+}
+
+.nav-btn:hover {
+    background-color: #85432e;
+    color: white;
+}
+
+
+/*Hero section:*/
+
+.hero {
+    background:
+        linear-gradient(rgba(45, 35, 29, 0.48),
+        rgba(45, 35, 29, 0.48)),
+        url("https://blog.canadianloghomes.com/wp-content/uploads/2024/04/cozy-home-ideas-1.jpg");
+
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 90px 0;
+}
+
+/* Hero text container: */
+.hero-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+/* Welcome text: */
+.hero-small {
+    color: #f2c9a7;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+/* Main heading: */
+.hero h1 {
+    font-size: 52px;
+    font-weight: bold;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+/* Second heading line: */
+.hero h1 span {
+    color: #f2c9a7;
+}
+
+/* Hero description: */
+.hero-description {
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 580px;
+    margin: 0 auto 30px;
+}
+
+
+/* Buttons: */
+
+.main-btn {
+    background-color: #a9573c;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 25px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.main-btn:hover,
+.main-btn:focus,
+.main-btn:active {
+    background-color: #85432e;
+    color: white;
+    transform: translateY(-2px);
+}
+
+
+/* Products section: */
+
+.products {
+    padding: 75px 0;
+}
+
+/* Heading area:*/
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.small-title {
+    color: #b66a4d;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.section-title {
+    color: #3d3531;
+    font-size: 34px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.section-description {
+    color: #82766e;
+    font-size: 15px;
+}
+
+
+/* Product cards: */
+
+.product-card {
+    background-color: white;
+    border: none;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Card hover effect: */
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Product image container: */
+.product-image {
+    height: 230px;
+    position: relative;
+    overflow: hidden;
+    background-color: #f1e9df;
+}
+
+/* Product images: */
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.06);
+}
+
+/* Products label: */
+.product-label {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background-color: #a9573c;
+    color: white;
+    font-size: 11px;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+/* Product information: */
+.product-card .card-body {
+    padding: 20px;
+    text-align: center;
+}
+
+.product-card .card-title {
+    font-size: 19px;
+    font-weight: bold;
+    color: #3d3531;
+    margin-bottom: 10px;
+}
+
+.product-card .card-text {
+    color: #82766e;
+    font-size: 13px;
+    line-height: 1.7;
+    min-height: 65px;
+}
+
+/* Product price: */
+.price {
+    color: #a9573c;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 12px 0 18px;
+}
+
+
+/* About section: */
+
+.about {
+    background-color: #f4ece3;
+    padding: 75px 0;
+}
+
+/* About image: */
+.about-image {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* About text: */
+.about-content {
+    padding: 20px 30px;
+}
+
+.about-content h2 {
+    color: #3d3531;
+    font-size: 34px;
+    font-weight: bold;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.about-content p:not(.small-title) {
+    color: #71655e;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+
+/* Footer: */
+
+footer {
+    background-color: #3d3531;
+    color: #eee4dc;
+    padding: 55px 0 15px;
+}
+
+/* Footer logo: */
+.footer-logo {
+    color: #e6b394;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Footer headings: */
+footer h4 {
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Footer paragraphs: */
+footer p {
+    color: #d1c4bb;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* Footer links: */
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #d1c4bb;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #e6b394;
+    padding-left: 5px;
+}
+
+/* Copyright area: */
+.copyright {
+    border-top: 1px solid #655a54;
+    text-align: center;
+    margin-top: 35px;
+    padding-top: 18px;
+}
+
+.copyright p {
+    margin-bottom: 0;
+    font-size: 12px;
+}
+
+
+/* Tablets screen size: */
+
+@media (max-width: 991px) {
+
+    /* Smaller hero heading */
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    /* Smaller product images */
+    .product-image {
+        height: 210px;
+    }
+
+    /* About text spacing */
+    .about-content {
+        padding: 10px;
+    }
+
+}
+
+
+/* Mobile phones screen size:*/
+@media (max-width: 576px) {
+
+    /* Header */
+    .my-navbar {
+        padding: 10px 0;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .my-navbar .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+
+    .nav-btn {
+        display: inline-block;
+        margin: 8px 0;
+    }
+    /* Hero section: */
+    .hero {
+        min-height: 400px;
+        padding: 65px 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .hero-small {
+        font-size: 11px;
+    }
+    /* Products section */
+    .products {
+        padding: 50px 0;
+    }
+
+    .section-title {
+        font-size: 27px;
+    }
+
+    .section-description {
+        font-size: 13px;
+    }
+
+    .product-image {
+        height: 240px;
+    }
+
+    .product-card .card-text {
+        min-height: auto;
+    }
+
+
+    /* About section: */
+    .about {
+        padding: 50px 0;
+    }
+
+    .about-image {
+        height: 250px;
+    }
+
+    .about-content {
+        padding: 15px 5px;
+        text-align: center;
+    }
+
+    .about-content h2 {
+        font-size: 28px;
+    }
+
+
+    /* Footer: */
+    footer {
+        padding: 40px 0 15px;
+    }
+
+    footer h4 {
+        font-size: 15px;
+    }
+
+}
